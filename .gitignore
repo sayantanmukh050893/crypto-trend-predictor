@@ -1,0 +1,32 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment files
+.env
+.venv/
+venv/
+*.egg-info/
+
+# DVC cache and logs
+.dvc/cache/
+.dvc/tmp/
+.dvc/config.local
+
+# MLflow artifacts
+mlruns/
+mlflow.db
+
+# Model files
+models/*.pkl
+
+# Streamlit config
+.streamlit/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

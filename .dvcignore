@@ -1,0 +1,11 @@
+# Ignore unnecessary raw files
+data/raw/*.tmp
+data/raw/*.bak
+
+# Ignore editor folders
+.vscode/
+.idea/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
